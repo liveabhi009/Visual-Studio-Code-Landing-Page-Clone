@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    crossorigin="anonymous"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100..900&family=Montserrat&family=Michroma&family=Inter&display=swap" rel="stylesheet"/>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <title>VS Clone</title>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            poppins: ["Poppins", "sans-serif"],
+            montserrat: ["Montserrat", "sans-serif"],
+            michroma: ["Michroma", "sans-serif"],
+            inter: ["Inter", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body>
+  <main class="bg-stone-900 min-h-screen overflow-hidden">
+
+    <nav class="fixed w-full z-50 bg-black text-white px-10 py-3 flex justify-between">
+      <ul class="flex gap-5 py-2 text-xl font-poppins">
+        <button class="bg-black px-2 flex gap-2 text-2xl font-bold">
+          <img src="./images/imgi_90_default.png" alt="" class="h-[30px]" />
+          Visual Studio Code
+        </button>
+        <li class="hidden lg:flex cursor-pointer hover:underline">Docs</li>
+        <li class="hidden lg:flex cursor-pointer hover:underline">Update</li>
+        <li class="hidden lg:flex cursor-pointer hover:underline">Blog</li>
+        <li class="hidden lg:flex cursor-pointer hover:underline">API</li>
+        <li class="hidden lg:flex cursor-pointer hover:underline">Extensions</li>
+        <li class="hidden lg:flex cursor-pointer hover:underline">MCP</li>
+        <li class="hidden lg:flex cursor-pointer hover:underline">FAQ</li>
+        <li class="hidden lg:flex cursor-pointer hover:underline">Learn</li>
+        <li class="hidden lg:flex cursor-pointer hover:underline">Events</li>
+      </ul>
+      <div class="flex items-center gap-6 font-poppins">
+        <div class="hidden 2xl:flex border border-white px-3 flex items-center gap-2 rounded-md py-2 w-max">
+          <img src="./images/imgi_1_search-dark.svg" alt="" />
+          <span class="hidden 2xl:inline">search</span>
+          <button class="hidden 2xl:flex px-3 rounded-md"></button>
+        </div>
+        <span class="block xl:hidden">
+          <img src="./images/imgi_1_search-dark.svg" alt="" class="text-3xl" />
+        </span>
+        <img src="./images/imgi_3_theme-light.svg" alt="" />
+        <button class="hidden lg:flex bg-blue-600 rounded-md px-4 py-2 hover:bg-yellow-400">
+          Download
+        </button>
+        <span class="lg:hidden">
+          <i class="fa-solid fa-bars" style="color: rgb(236, 236, 233);"></i>
+        </span>
+      </div>
+    </nav>
+    <section class="max-w-full bg-blue-600 flex justify-center items-center mt-12 flex-wrap p-6">
+      <h1 class="font-poppins text-xl sm:text-2xl md:text-3xl lg:text-4xl font-semibold">Explore Agentic Development</h1>
+      <p class="mt-4 hover:underline cursor-pointer text-gray-100">-Join a GitHub Copilot Dev Day near you!</p>
+    </section>
+    
+    <section class="flex flex-col items-center justify-center mt-12 gap-8 font-poppins">
+      <h1 class="font-bold text-5xl md:text-6xl lg:text-7xl text-white text-center">
+        The open source AI code editor
+      </h1>
+      <h1 class="text-blue-300 md:text-3xl lg:text-4xl text-xl text-center">
+        Your home for multi-agent development
+      </h1>
+    </section>
+
+ 
+    <section class="flex justify-center mt-10">
+      <div class="hidden md:flex max-w-3xl bg-stone-800 flex-col py-4 px-12 gap-3 rounded-md items-center">
+        <button class="bg-white px-4 py-3 flex items-center gap-2 rounded-md text-xl font-semibold w-max">
+          <img src="./images/imgi_50_default.svg" alt="" /> Download for Windows
+        </button>
+        <div class="hidden md:flex max-w-3xl bg-stone-800 flex-col py-3 px-10 gap-3 rounded-md items-center mt-4">
+          <button class="bg-white px-4 py-3 flex items-center gap-3 rounded-md text-xl font-semibold w-max">
+            <i class="fa-brands fa-linux pt-2 text-5xl"></i> Download for Linux
+          </button>
+          <p class="text-white mt-3">Web, Insiders edition, or other platforms</p>
+          <p class="text-white mt-2">
+            By using VS Code, you agree to its license and privacy statement.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="flex justify-center">
+      <div class="md:hidden max-w-md bg-stone-800 flex-col py-4 px-12 gap-3 rounded-md items-center">
+        <button class="bg-white w-max flex items-center px-3 py-2 rounded-md font-bold">
+          <img src="./images/imgi_51_default.svg" alt="" class="w-[50px]" /> Download for Linux
+        </button>
+        <button class="bg-white w-max flex items-center px-3 py-2 rounded-md font-bold">
+          <img src="./images/imgi_51_default.svg" alt="" class="w-[50px]" /> Download for Linux
+        </button>
+        <p class="text-white text-sm cursor-pointer hover:underline mt-2">
+          Web, Insiders edition, or other platforms
+        </p>
+        <p class="text-white text-sm text-center cursor-pointer hover:underline mt-2">
+          By using VS Code, you agree to its license and privacy statement.
+        </p>
+      </div>
+    </section>
+
+
+    <section class="mt-40 flex justify-center items-center">
+      <div class="max-w-[750px] mx-auto relative h-[350px] md:h-[550px] container">
+        <img class="absolute inset-0 h-full object-cover" src="./images/imgi_91_hero-background.webp" alt="" />
+        <div class="flex justify-center items-center h-full w-full px-2">
+          <img class="absolute w-full px-10" src="./images/imgi_28_swimlane-customized-light.png" alt="" />
+        </div>
+      </div>
+    </section>
+    
+    <section class="lg:flex justify-between lg:px-20 px-10 mt-10 gap-6 items-start">
+      <div class="flex flex-col gap-5 md:w-1/2 mt-20">
+        <h1 class="text-2xl font-bold font-poppins text-white">Agents that build for you</h1>
+        <p class="text-blue-200">
+          Hand off tasks to AI agents that autonomously plan, make code changes, run commands, and iterate until the job is done.
+        </p>
+        <p class="text-blue-200">
+          For example, assign a CLI-based agent to triage and fix bugs in the background, interact with another agent to implement a feature using live validation in the integrated browser, and delegate a homepage redesign to a cloud agent that opens a pull request for your team to review.
+        </p>
+        <p class="text-blue-400 cursor-pointer hover:underline mt-4">Get started with agents</p>
+      </div>
+      <div class="max-w-[750px] mx-auto relative h-[350px] md:h-[550px] container">
+        <img class="absolute inset-0 h-full object-cover" src="./images/imgi_91_hero-background.webp" alt="" />
+        <div class="flex justify-center items-center h-full w-full px-2">
+          <img class="absolute w-full px-10" src="./images/imgi_30_swimlane-anywhere-light.png" alt="" />
+        </div>
+      </div>
+    </section>
+
+
+    <section class="flex flex-col md:flex-row justify-between gap-8 mt-10 px-8 md:px-12 lg:px-24">
+      <div class="bg-stone-800 flex flex-col p-6 rounded-xl gap-6 w-full md:w-1/3">
+        <h1 class="text-white font-bold font-poppins text-xl md:text-2xl">Any agent, any model</h1>
+        <p class="text-blue-100 text-sm md:text-base">
+          Use the agent harness that fits your workflow. Run agents locally or in the cloud, with Copilot or third-party providers like Claude and OpenAI.
+        </p>
+        <p class="text-blue-100 text-sm md:text-base">
+          Choose from dozens of models across providers, from fast completion models to advanced reasoning models. Or bring your own key to use any model from any provider.
+        </p>
+      </div>
+      
+      <div class="bg-stone-800 flex flex-col p-8 md:p-10 rounded-xl gap-6 w-full md:w-1/3 mt-8 md:mt-0">
+        <h1 class="text-white font-bold font-poppins text-xl md:text-2xl">All your sessions, one view</h1>
+        <p class="text-blue-100 text-sm md:text-base">
+          Stay productive while multiple agents work on tasks in parallel. Track all your agent sessions from a single view, regardless of where they run.
+        </p>
+        <p class="text-blue-100 text-sm md:text-base">
+          Quickly filter and monitor sessions, or dive into an individual agent interaction, without switching to a different tool or terminal.
+        </p>
+      </div>
+      
+      <div class="bg-stone-800 flex flex-col p-8 md:p-10 rounded-xl gap-6 w-full md:w-1/3 mt-8 md:mt-0">
+        <h1 class="text-white font-bold font-poppins text-xl md:text-2xl">Your rules, your agents</h1>
+        <p class="text-blue-100 text-sm md:text-base">
+          Ensure agents follow your practices and team workflows. Define custom instructions, add agent skills, or build custom agents tailored to your project.
+        </p>
+        <p class="text-blue-100 text-sm md:text-base">
+          Connect to external tools and services with MCP servers, or install agent plugins or extensions to expand the agent's capabilities.
+        </p>
+      </div>
+    </section>
+
+
+    <div class="px-6 md:px-24">
+  <section class="container bg-[url('./images/imgi_92_copilot-free-banner-bg-dark.webp')] mt-12 rounded-lg bg-cover bg-center">
+    <div class="md:flex justify-between items-center text-white py-6 lg:px-12 px-6 min-h-[150px]">
+      <h1 class="text-xl md:text-3xl font-bold font-poppins mb-4 md:mb-0">
+        Start building with AI agents for free
+      </h1>
+      <span class="flex flex-col gap-2 md:gap-4">
+        <p class="text-sm md:text-base">No trial. No credit card required. Just your GitHub account.</p>
+        <button class="bg-green-600 rounded-md px-6 py-2 hover:bg-yellow-600 w-max text-sm md:text-base">
+          Try Free
+        </button>
+      </span>
+    </div>
+  </section>
+</div>
+    <section class="lg:flex justify-between px-10 lg:px-20 py-10">
+
+      <div class="flex flex-col gap-6 mt-20 md:w-1/2">
+        <h1 class="text-3xl font-bold text-white font-poppins">
+          A world-class code editor at its core
+        </h1>
+        <p class="text-blue-200">
+          VS Code has been the editor of choice for millions of developers for over a decade. AI-powered inline suggestions, intelligent completions, and a rich editing experience make it just as powerful when you're writing code yourself.
+        </p>
+        <p class="text-blue-200">
+          Seamlessly switch between working with agents and hands-on coding, all within the same editor.
+        </p>
+        <p class="text-blue-400 cursor-pointer hover:underline">
+          Get started with VS Code
+        </p>
+      </div>
+
+      <div class="container relative md:h-[550px] h-[350px] max-w-[750px] mx-auto">
+        <img class="absolute h-full" src="./images/imgi_91_hero-background.webp" alt="" />
+        <div class="flex justify-center items-center h-full max-w-full mx-auto px-2">
+          <img class="absolute w-full px-10" src="./images/imgi_29_swimlane-anywhere.png" alt="" />
+        </div>
+      </div>
+    </section>
+
+
+    <section class="px-10 lg:px-20 py-10">
+      <div class="md:flex justify-between gap-20">
+
+        <div class="xl:w-2/4 mt-20 flex flex-col gap-10 md:w-1/2">
+          <h1 class="text-3xl font-bold text-white font-poppins">
+            Code with extensions
+          </h1>
+          <p class="text-white">
+            Extend your agents with tools from extensions and Model Context Protocol servers. Or,
+            <span class="text-blue-200 cursor-pointer hover:underline">build your own extension to power your team's unique scenarios.</span>
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-10 md:mt-0 mt-10">
+
+          <div class="bg-stone-800 flex justify-between w-max gap-2 rounded-md px-5 py-2">
+            <img src="./images/imgi_6_extension-python.png" alt="" class="h-[50px]" />
+            <span class="flex flex-col gap-2 text-blue-200 hidden lg:flex">
+              <h1 class="text-white font-bold">python</h1>
+              <p>Add rich language support for python</p>
+            </span>
+          </div>
+          <div class="bg-stone-800 flex justify-between w-max gap-2 rounded-md px-5 py-2">
+            <img src="./images/imgi_7_extension-stripe.png" alt="" class="h-[50px]" />
+            <span class="flex flex-col gap-2 text-blue-200 hidden lg:flex">
+              <h1 class="text-white font-bold font-poppins">Stripe</h1>
+              <p>Build, test and use Stripe inside your editor</p>
+            </span>
+          </div>
+          <div class="bg-stone-800 flex justify-between w-max gap-2 rounded-md px-5 py-2">
+            <img src="./images/imgi_8_extension-c.png" alt="" class="h-[50px]" />
+            <span class="flex flex-col gap-2 text-blue-200 hidden lg:flex">
+              <h1 class="text-white font-bold font-poppins">C/C++</h1>
+              <p>Add rich language support for C/C++</p>
+            </span>
+          </div>
+          <div class="bg-stone-800 flex justify-between w-max gap-2 rounded-md px-5 py-2">
+            <img src="./images/imgi_9_extension-jupyter.png" alt="" class="h-[50px]" />
+            <span class="flex flex-col gap-2 text-blue-200 hidden lg:flex">
+              <h1 class="text-white font-bold font-poppins">Jupyter</h1>
+              <p>Language support for Jupyter Notebooks</p>
+            </span>
+          </div>
+          <div class="bg-stone-800 flex justify-between w-max gap-2 rounded-md px-5 py-2">
+            <img src="./images/imgi_10_extension-gitlens.png" alt="" class="h-[50px]" />
+            <span class="flex flex-col gap-2 text-blue-200 hidden lg:flex">
+              <h1 class="text-white font-bold font-poppins">GitLens</h1>
+              <p>Supercharge your git experience</p>
+            </span>
+          </div>
+          <div class="bg-stone-800 flex justify-between w-max gap-2 rounded-md px-5 py-2">
+            <img src="./images/imgi_11_extension-cs-dev-kit.png" alt="" class="h-[50px]" />
+            <span class="flex flex-col gap-2 text-blue-200 hidden lg:flex">
+              <h1 class="text-white font-bold font-poppins">C# Dev Kit</h1>
+              <p>Powerful tools for your C# environment</p>
+            </span>
+          </div>
+          <div class="bg-stone-800 flex justify-between w-max gap-2 rounded-md px-5 py-2">
+            <img src="./images/imgi_12_extension-mongodb.png" alt="" class="h-[50px]" />
+            <span class="flex flex-col gap-2 text-blue-200 hidden lg:flex">
+              <h1 class="text-white font-bold font-poppins">MongoDB</h1>
+              <p>Extension for MongoDB agent</p>
+            </span>
+          </div>
+          <div class="bg-stone-800 flex justify-between w-max gap-2 rounded-md px-5 py-2">
+            <img src="./images/imgi_13_extension-azure.png" alt="" class="h-[50px]" />
+            <span class="flex flex-col gap-2 text-blue-200 hidden lg:flex">
+              <h1 class="text-white font-bold font-poppins">GitHub Copilot for Azure</h1>
+              <p>Streamline development for Azure</p>
+            </span>
+          </div>
+          <div class="bg-stone-800 flex justify-between w-max gap-2 rounded-md px-5 py-2">
+            <img src="./images/imgi_14_extension-remote.png" alt="" class="h-[45px]" />
+            <span class="flex flex-col gap-2 text-blue-200 hidden lg:flex">
+              <h1 class="text-white font-bold font-poppins">Remote Development</h1>
+              <p>Open folder in remote container</p>
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="flex justify-center items-center mt-10">
+        <p class="text-white">
+          View 80k+ extensions in the
+          <span class="text-blue-400 cursor-pointer hover:underline">Extension Marketplace</span>
+        </p>
+      </div>
+    </section>
+
+
+    <section class="flex justify-between lg:px-20 px-10 py-10 md:flex-row flex-col-reverse">
+
+      <div class="w-full md:w-1/4 flex flex-col gap-10 mt-20">
+        <h1 class="text-3xl font-bold text-white font-poppins">Code in any language</h1>
+        <p class="text-blue-200">
+          VS Code supports almost every major programming language. Several ship in the box, like JavaScript, TypeScript, CSS, and HTML, but extensions for others can be found in the VS Code Marketplace.
+        </p>
+      </div>
+    
+      <div class="flex flex-wrap justify-start gap-10 md:w-1/2 text-white">
+        <span class="flex items-center gap-2">
+          <img src="./images/imgi_15_language-js.png" alt="" class="h-[50px]" />
+          JavaScript
+        </span>
+        <span class="flex items-center gap-2">
+          <img src="./images/imgi_16_language-ts.png" alt="" class="h-[50px]" />
+          TypeScript
+        </span>
+        <span class="flex items-center gap-2">
+          <img src="./images/imgi_17_language-python.png" alt="" class="h-[50px]" />
+          Python
+        </span>
+        <span class="flex items-center gap-2">
+          <img src="./images/imgi_18_language-cs.png" alt="" class="h-[50px]" />
+          C#
+        </span>
+        <span class="flex items-center gap-2">
+          <img src="./images/imgi_19_language-cpp.png" alt="" class="h-[50px]" />
+          C++
+        </span>
+        <span class="flex items-center gap-2">
+          <img src="./images/imgi_20_language-html.png" alt="" class="h-[50px]" />
+          HTML
+        </span>
+        <span class="flex items-center gap-2">
+          <img src="./images/imgi_21_language-java.png" alt="" class="h-[50px]" />
+          Java
+        </span>
+        <span class="flex items-center gap-2">
+          <img src="./images/imgi_22_language-json.png" alt="" class="h-[50px]" />
+          JSON
+        </span>
+        <span class="flex items-center gap-2">
+          <img src="./images/imgi_23_language-php.png" alt="" class="h-[50px]" />
+          PHP
+        </span>
+        <span class="flex items-center gap-2">
+          <img src="./images/imgi_24_language-markdown.png" alt="" class="h-[50px]" />
+          Markdown
+        </span>
+        <span class="flex items-center gap-2">
+          <img src="./images/imgi_25_language-powershell.png" alt="" class="h-[50px]" />
+          Powershell
+        </span>
+        <span class="flex items-center gap-2">
+          <img src="./images/imgi_26_language-yaml.png" alt="" class="h-[50px]" />
+          YAML
+        </span>
+      </div>
+    </section>
+
+
+    <section class="flex flex-col-reverse md:flex-row justify-between gap-10 lg:px-20 px-10 py-10">
+      
+      <div class="flex flex-col gap-6 py-10 md:w-1/2">
+        <h1 class="text-white font-bold text-3xl font-poppins">Fully customizable</h1>
+        <p class="text-blue-200">
+          Customize your VS Code UI and layout so that it fits your coding style.
+        </p>
+        <p class="text-blue-200">
+          <span class="text-blue-400 font-bold cursor-pointer hover:underline">Color themes</span> let you modify the colors in VS Code's user interface to suit your preferences and work environment.
+        </p>
+        <p class="text-blue-200">
+          <span class="text-blue-400 font-bold cursor-pointer hover:underline">Settings Sync</span> enables you to share your user settings across your VS Code instances with the Settings Sync feature.
+        </p>
+        <p class="text-blue-200">
+          <span class="text-blue-400 font-bold cursor-pointer hover:underline">Profiles</span> let you create sets of customizations and quickly switch between them or share them with others.
+        </p>
+      </div>
+     
+      <div class="flex justify-center md:w-1/2">
+        <img src="./images/imgi_27_swimlane-customized.png" alt="" class="lg:w-[650px] w-[500px]" />
+      </div>
+    </section>
+
+
+    <section class="flex flex-col md:flex-row justify-between gap-10 px-20 py-10">
+   
+      <div class="flex flex-col gap-6 mt-20 md:w-1/2">
+        <h1 class="text-white text-3xl font-bold font-poppins">Code anywhere</h1>
+        <p class="text-blue-200">
+          Code wherever you're most productive, whether you're connected to the cloud, a remote repository, or in the browser with VS Code for the Web (vscode.dev).
+        </p>
+        <p class="text-blue-200">
+          <span class="text-blue-400 font-bold cursor-pointer hover:underline">Built-in Source Control</span> empowers you with Git support out-of-the-box. Many other source control providers are available through extensions.
+        </p>
+        <p class="text-blue-200">
+          <span class="text-blue-400 font-bold cursor-pointer hover:underline">GitHub Codespaces</span> provides cloud-powered development environments for any activity - whether it's a long-term project, or a short-term task like reviewing a pull request.
+        </p>
+      </div>
+     
+      <div class="flex justify-center md:w-1/2">
+        <img src="./images/imgi_29_swimlane-anywhere.png" alt="" class="lg:w-[650px] w-[500px] md:mt-0 mt-5" />
+      </div>
+    </section>
+
+
+    <section class="flex flex-col items-center justify-center gap-6 text-center">
+      <h1 class="text-3xl font-bold text-white font-poppins">Code with rich features</h1>
+      <p class="text-blue-200">
+        There's a lot more to an editor. Whether it's using built-in features or rich extensions, there's something for everyone.
+      </p>
+    </section>
+
+
+    <section class="flex flex-wrap justify-center gap-8 px-24 py-12">
+  
+      <div class="bg-gray-800 rounded-lg w-[300px] p-6 flex flex-col items-center text-center">
+        <img src="./images/imgi_31_codicon-terminal.svg" alt="" class="h-[40px] mb-3" />
+        <h3 class="text-white font-semibold font-poppins mb-2">Integrated terminal</h3>
+        <p class="text-blue-200 text-sm">
+          Use your favorite shell whether it's zsh, pwsh, or git bash, all inside the editor.
+        </p>
+      </div>
+      
+      <div class="bg-gray-800 rounded-lg w-[300px] p-6 flex flex-col items-center text-center">
+        <img src="./images/imgi_32_codicon-debug.svg" alt="" class="h-[40px] mb-3" />
+        <h3 class="text-white font-semibold font-poppins mb-2">Run code</h3>
+        <p class="text-blue-200 text-sm">
+          Run and debug your code without leaving your editor.
+        </p>
+      </div>
+      
+      <div class="bg-gray-800 rounded-lg w-[300px] p-6 flex flex-col items-center text-center">
+        <img src="./images/imgi_33_codicon-version-control.svg" alt="" class="h-[40px] mb-3" />
+        <h3 class="text-white font-semibold font-poppins mb-2">Version Control</h3>
+        <p class="text-blue-200 text-sm">
+          Built-in support for git and many other source control providers.
+        </p>
+      </div>
+      
+      <div class="bg-gray-800 rounded-lg w-[300px] p-6 flex flex-col items-center text-center">
+        <img src="./images/imgi_34_codicon-build-tasks.svg" alt="" class="h-[40px] mb-3" />
+        <h3 class="text-white font-semibold font-poppins mb-2">Build tasks</h3>
+        <p class="text-blue-200 text-sm">
+          Run tools and analyze their results from within VS Code.
+        </p>
+      </div>
+      
+      <div class="bg-gray-800 rounded-lg w-[300px] p-6 flex flex-col items-center text-center">
+        <img src="./images/imgi_35_codicon-local-history.svg" alt="" class="h-[40px] mb-3" />
+        <h3 class="text-white font-semibold font-poppins mb-2">Local history</h3>
+        <p class="text-blue-200 text-sm">
+          Never lose your changes with automatically tracked local history.
+        </p>
+      </div>
+      
+      <div class="bg-gray-800 rounded-lg w-[300px] p-6 flex flex-col items-center text-center">
+        <img src="./images/imgi_36_codicon-themes.svg" alt="" class="h-[40px] mb-3" />
+        <h3 class="text-white font-semibold font-poppins mb-2">Themes</h3>
+        <p class="text-blue-200 text-sm">
+          Your theme is an extension of your personality. Add some flair to your editor and add your touch.
+        </p>
+      </div>
+      
+      <div class="bg-gray-800 rounded-lg w-[300px] p-6 flex flex-col items-center text-center">
+        <img src="./images/imgi_37_codicon-accessibility.svg" alt="" class="h-[40px] mb-3" />
+        <h3 class="text-white font-semibold font-poppins mb-2">Accessibility</h3>
+        <p class="text-blue-200 text-sm">
+          Optimize experience for screen readers, high contrast themes, and keyboard-only navigation.
+        </p>
+      </div>
+      
+      <div class="bg-gray-800 rounded-lg w-[300px] p-6 flex flex-col items-center text-center">
+        <img src="./images/imgi_38_codicon-web.svg" alt="" class="h-[40px] mb-3" />
+        <h3 class="text-white font-semibold font-poppins mb-2">Web support</h3>
+        <p class="text-blue-100 text-sm">
+          Whether you're on your phone, tablet, or desktop, you can access your code from anywhere.
+        </p>
+      </div>
+    
+    </section>
+
+    <section class="flex flex-col lg:flex-row justify-between px-10 lg:px-20 py-10">
+  
+      <div class="flex flex-wrap gap-4 items-center mb-6 lg:mb-0">
+        <img src="./images/imgi_39_github-icon.svg" alt="" class="w-[30px]" />
+        <img src="./images/imgi_40_x-icon.svg" alt="" class="w-[30px]" />
+        <img src="./images/imgi_41_linkedin-icon.svg" alt="" class="w-[30px]" />
+        <img src="./images/imgi_42_bluesky-icon.svg" alt="" class="w-[30px]" />
+        <img src="./images/imgi_43_reddit-icon.svg" alt="" class="w-[30px]" />
+        <img src="./images/imgi_44_podcast-icon.svg" alt="" class="w-[30px]" />
+        <img src="./images/imgi_45_tiktok-icon.svg" alt="" class="w-[30px]" />
+        <img src="./images/imgi_46_youtube-icon.svg" alt="" class="w-[30px]" />
+      </div>
+    
+      <div class="flex items-center justify-center lg:mt-0 mt-6">
+        <img src="./images/imgi_47_microsoft.svg" alt="" />
+      </div>
+    
+    </section>
+
+
+    <section class="flex flex-col items-start gap-6 px-24 py-6 bg-gray-900 text-white mb-40">
+      <ul class="flex flex-wrap gap-8 font-poppins list-none m-0 p-0">
+        <li class="cursor-pointer hover:underline">support</li>
+        <li class="cursor-pointer hover:underline">Privacy</li>
+        <li class="cursor-pointer hover:underline">Terms of Use</li>
+        <li class="cursor-pointer hover:underline">License</li>
+      </ul>
+      <ul class="flex gap-6 font-poppins list-none m-0 p-0">
+        <li class="flex items-center gap-2">
+          <img src="./images/imgi_89_default.svg" alt="" class="w-[30px]" />
+          <span>Your privacy choices</span>
+        </li>
+        <li>Consumer Health Privacy</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
