@@ -11,6 +11,10 @@ This project demonstrates the ability to recreate a production-level UI using ut
 
 ---
 
+## LIVE 
+
+[Live]( https://liveabhi009.github.io/Visual-Studio-Code-Landing-Page-Clone/)
+
 ## IMAGE
 
 ![image](./IMG1.png)
